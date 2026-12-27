@@ -1,5 +1,5 @@
 
-Hostel Mess Management System
+Hostel Mess Management System>>endl;
 A console-based C++ application for managing hostel mess students, meal attendance, monthly bills, staff-recorded leave rebates, and food wastage. It stores records in local text and CSV files, so no database or third-party library is required.
 
 Demo project: The staff portal uses a hard-coded demo PIN (1234), and the student portal identifies a student by roll number only. These are not secure authentication mechanisms and should not be used for real student or financial data.
