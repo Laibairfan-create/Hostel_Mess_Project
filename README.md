@@ -1,23 +1,24 @@
 
-Hostel Mess Management System>>endl;
+Hostel Mess Management System
+
 A console-based C++ application for managing hostel mess students, meal attendance, monthly bills, staff-recorded leave rebates, and food wastage. It stores records in local text and CSV files, so no database or third-party library is required.
 
 Demo project: The staff portal uses a hard-coded demo PIN (1234), and the student portal identifies a student by roll number only. These are not secure authentication mechanisms and should not be used for real student or financial data.
+
 Features
 
-Register students and record their roll number, name, room, and joining day.
-Record daily meals and guest meals for each student.
-Apply leave rebates and mark late fees.
-View an individual student's bill.
-Record daily menus, cooked plates, and eaten plates; calculate food wastage.
-Generate monthly bills (monthly_bills.csv) and an attendance summary (monthly_report.txt).
-Generate a food-wastage report (wastage_report.txt).
-Configure mess rates and holidays in config.txt.
-Append warden actions to audit_log.txt and create .bak copies of data files before saving.
-Run six assertion-based tests for bill calculations, wastage percentages, and student lookup.
+•Register students and record their roll number, name, room, and joining day.
+•Record daily meals and guest meals for each student.
+•Apply leave rebates and mark late fees.View an individual student's bill.Record daily menus, cooked plates, and eaten plates; calculate food wastage.
+•Generate monthly bills (monthly_bills.csv) and an attendance summary (monthly_report.txt).
+•Generate a food-wastage report (wastage_report.txt).
+•Configure mess rates and holidays in config.txt.
+•Append warden actions to audit_log.txt and create .bak copies of data files before saving.Run six assertion-based tests for bill calculations, wastage percentages, and student lookup.
+
 Requirements
 
 Windows
+
 A C++ compiler with C++11 support, such as MinGW-w64 GCC
 PowerShell or another terminal
 The project uses only the C++ standard library.
